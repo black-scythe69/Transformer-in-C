@@ -29,9 +29,9 @@ The primary goal is to understand the mathematical and computational foundations
 This is an ongoing learning and implementation project, with further development focused on completing the architecture, training pipeline and text generation.
 
 ## To run it:
-- **Step 1: to run the tokeniser: 
-       gcc main.c bpe.c -o tokenizer.exe -O2 -std=c11
-       .\tokenizer.exe
-- **Step 2: to run the transformer:
-       gcc -O3 -march=native transformer.c bpe.c -o transformer -lm
-       .\transformer.exe
+- **Step 1:** to run the tokeniser:
+-        gcc main.c bpe.c -o tokenizer.exe -O2 -std=c11
+-       .\tokenizer.exe
+- **Step 2:** to run the transformer:
+-       gcc -O3 -march=native transformer.c bpe.c -o transformer -lm
+-       .\transformer.exe
